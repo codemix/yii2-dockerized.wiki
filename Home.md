@@ -1,3 +1,7 @@
+# Yii2 Dockerized
+
+A template for Docker based Yii2 applications.
+
  * [1. What is this?](1.-What-is-this%3F)
   * [Features](1.-What-is-this%3F#features)
   * [Image Variants](1.-What-is-this%3F#image-variants)

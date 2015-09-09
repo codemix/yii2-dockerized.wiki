@@ -4,7 +4,7 @@
  * [2. How to use](2.-How-to-use)
   * [Create a new project](2.-How-to-use#create-a-new-project)
   * [Set up a development environment](2.-How-to-use#set-up-a-development-environment)
- * [3. How to configure](#3-how-to-configure)
-  * [Environment Variables](#environment-variables)
-  * [Configuration Files](#configuration-files)
+ * [3. How to configure](3.-How-to-configure)
+  * [Environment Variables](3.-How-to-configure#environment-variables)
+  * [Configuration Files](3.-How-to-configure#configuration-files)
 

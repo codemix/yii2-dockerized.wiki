@@ -1,5 +1,11 @@
 # Yii2 Dockerized
 
+## Content
+
+ * [1. What is this](#1-what-is-this)
+ * [2. How to use](#2-how-to-use)
+ * [3. How to configure](#3-how-to-configure)
+
 ## 1. What is this?
 
 This project is a template for your own Yii2 applications. You can use it as a starting

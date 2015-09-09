@@ -7,4 +7,10 @@
  * [3. How to configure](3.-How-to-configure)
   * [Environment Variables](3.-How-to-configure#environment-variables)
   * [Configuration Files](3.-How-to-configure#configuration-files)
+ * [4. How to test](4.-How-to-test)
+  * [Setup](4.-How-to-test#setup)
+  * [Writing tests](4.-How-to-test#writing-tests)
+  * [Running tests](4.-How-to-test#running-tests)
+  * [Creating fixtures](4.-How-to-test#creating-fixtures)
+  * [Directory structure](4.-How-to-test#directory-structure)
 

@@ -18,3 +18,8 @@ A template for Docker based Yii2 applications.
   * [Creating fixtures](4.-How-to-test#creating-fixtures)
   * [Directory structure](4.-How-to-test#directory-structure)
  * [5. How to use PHP-FPM or HHVM](5.-How-to-use-PHP-FPM-or-HHVM)
+ * [6. Docker Workflows](6.-Docker-Workflows)
+  * [Dockerfile Based](6.-Docker-Workflows#dockerfile-based)
+  * [Docker Image Based](6.-Docker-Workflows#docker-image-based)
+    * [Without A Base Image](6.-Docker-Workflows#without-a-base-image)
+    * [Using A Base Image](6.-Docker-Workflows#using-a-base-image)

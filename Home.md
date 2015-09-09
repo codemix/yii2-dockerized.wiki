@@ -1,4 +1,4 @@
- * [1. What is this](#1-what-is-this)
+ * [1. What is this?](what-is-this#1-what-is-this)
   * [Features](#features)
   * [Image Variants](#image-variants)
  * [2. How to use](#2-how-to-use)

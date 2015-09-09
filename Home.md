@@ -23,3 +23,9 @@ A template for Docker based Yii2 applications.
   * [Docker Image Based](6.-Docker-Workflows#docker-image-based)
     * [Without A Base Image](6.-Docker-Workflows#without-a-base-image)
     * [Using A Base Image](6.-Docker-Workflows#using-a-base-image)
+ * [7. FAQ]
+  * [Where Are Composer Packages Installed?](7.-FAQ#where-are-composer-packages-installed)
+  * [How can I Update Or Install New Composer Packages?](7.-FAQ#how-can-i-update-or-install-new-composer-packages)
+  * [How can I make composer packages available locally?](7.-FAQ#how-can-i-make-composer-packages-available-locally)
+  * [How Can I Log To A File?](7.-FAQ#how-can-i-log-to-a-file)
+  * [How Can I Add PHP / HHVM Extensions?](7.-FAQ#how-can-i-add-php--hhvm-extensions)

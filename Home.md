@@ -8,7 +8,7 @@
   * [Set up a development environment](#set-up-a-development-environment)
  * [3. How to configure](#3-how-to-configure)
   * [Environment Variables](#environment-variables)
-  * [Configuration Files][#configuration-files]
+  * [Configuration Files](#configuration-files)
 
 ## 1. What is this?
 

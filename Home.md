@@ -1,5 +1,7 @@
 # Yii2 Dockerized
 
+**IMPORTANT: Some pages are outdated and refer to an older version that used our yii2-dockerbase image.** We still keep the wiki here for reference.
+
 A template for Docker based Yii2 applications.
 
  * [1. What is this?](1.-What-is-this%3F)
